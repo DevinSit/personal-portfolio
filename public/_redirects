@@ -1,5 +1,0 @@
-# Cloudflare Pages: SPA fallback. Any path that does not match a static
-# file in the build output is served index.html (with HTTP 200) instead of a 404.
-# Navigation within the app uses URL hashes, so this only covers direct loads
-# of unknown paths.
-/*    /index.html   200
