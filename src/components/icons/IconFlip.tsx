@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 const IconFlip = ({className = ""}) => (
     <svg
         className={className}

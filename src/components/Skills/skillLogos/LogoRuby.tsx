@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 const LogoRuby = ({className = ""}) => (
     <svg
         className={className}

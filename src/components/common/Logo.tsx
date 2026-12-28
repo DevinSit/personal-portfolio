@@ -1,5 +1,5 @@
 import classNames from "classnames";
-import {IconLogo, IconLogoInverted} from "components/icons";
+import {IconLogo, IconLogoInverted} from "../icons";
 import "./Logo.scss";
 
 interface LogoProps {

@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 const IconExternalLink = ({className = ""}) => (
     <svg
         className={className}

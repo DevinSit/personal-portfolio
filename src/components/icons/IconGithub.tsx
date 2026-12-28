@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 const IconGithub = ({className = ""}) => (
     <svg
         className={className}

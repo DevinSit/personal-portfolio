@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 const LogoSass = ({className = ""}) => (
     <svg className={className} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 547.8 410.6">
         <path

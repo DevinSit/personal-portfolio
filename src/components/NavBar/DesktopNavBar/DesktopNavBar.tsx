@@ -1,8 +1,8 @@
 import {useCallback, useEffect, useMemo, useState} from "react";
 import classNames from "classnames";
-import {Logo} from "components/common";
-import {NAVBAR_ITEMS} from "utils/constants";
-import {debounceWithLeading, scrollTo} from "utils/helpers";
+import {Logo} from "../../common";
+import {NAVBAR_ITEMS} from "../../../utils/constants";
+import {debounceWithLeading, scrollTo} from "../../../utils/helpers";
 import "./DesktopNavBar.scss";
 
 // Handles transitioning the header from the 'docked' state at the very top of

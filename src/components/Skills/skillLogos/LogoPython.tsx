@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 const LogoPython = ({className = ""}) => (
     <svg
         className={className}

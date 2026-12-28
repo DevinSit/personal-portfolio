@@ -1,6 +1,4 @@
-/* eslint-disable max-len */
-
-import {SectionHeader} from "components/common";
+import {SectionHeader} from "../common";
 import "./About.scss";
 
 const About = () => (

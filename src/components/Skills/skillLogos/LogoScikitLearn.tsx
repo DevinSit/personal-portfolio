@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 const LogoScikitLearn = ({className = ""}) => (
     <svg
         className={className}

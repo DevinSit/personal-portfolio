@@ -1,5 +1,5 @@
 import {useEffect} from "react";
-import {scrollTo} from "utils/helpers";
+import {scrollTo} from "../../utils/helpers";
 import DesktopNavBar from "./DesktopNavBar";
 import MobileNavBar from "./MobileNavBar";
 import "./NavBar.scss";

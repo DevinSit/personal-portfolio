@@ -1,6 +1,6 @@
-import {Logo} from "components/common";
-import {IconNextSection} from "components/icons";
-import {scrollTo} from "utils/helpers";
+import {Logo} from "../common";
+import {IconNextSection} from "../icons";
+import {scrollTo} from "../../utils/helpers";
 import "./Home.scss";
 
 const TagLineCircle = () => (

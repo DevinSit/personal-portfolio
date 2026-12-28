@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 const IconLogoInverted = ({className = ""}) => (
     <svg
         className={className}

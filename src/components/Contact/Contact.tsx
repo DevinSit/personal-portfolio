@@ -1,5 +1,5 @@
-import {SectionHeader} from "components/common";
-import {IconEmail, IconGithub, IconLinkedin} from "components/icons";
+import {SectionHeader} from "../common";
+import {IconEmail, IconGithub, IconLinkedin} from "../icons";
 import "./Contact.scss";
 
 const ContactInfo = () => (

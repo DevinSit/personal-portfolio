@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 const IconBack = ({className = ""}) => (
     <svg
         className={className}

@@ -1,4 +1,6 @@
-/* eslint-disable max-len */
+// This module is a data map (skill -> description component + logos), not a component
+// boundary, so mixing content components with data exports is intentional.
+/* eslint-disable react-refresh/only-export-components */
 
 import * as SkillLogos from "./skillLogos";
 

@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 const LogoReact = ({className = ""}) => (
     <svg
         className={className}

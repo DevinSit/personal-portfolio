@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 const IconLinkedin = ({className = ""}) => (
     <svg
         className={className}

@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 const LogoKeras = ({className = ""}) => (
     <svg
         className={className}

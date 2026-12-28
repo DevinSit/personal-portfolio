@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 const LogoGoogleCloud = ({className = ""}) => (
     <svg
         className={className}

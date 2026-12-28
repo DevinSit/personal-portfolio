@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 const LogoKubernetes = ({className = ""}) => (
     <svg
         className={className}

@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 const IconNextSection = ({className = ""}) => (
     <svg
         className={className}

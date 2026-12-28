@@ -10,7 +10,8 @@ interface LazyImageProps extends ImgHTMLAttributes<HTMLImageElement> {
 }
 
 const LazyImage = ({src, ...otherProps}: LazyImageProps) => {
-    const [inView, setInView] = useState(false);
+    // Don't bother with polyfilling IntersectionObserver; just load the image non-lazily.
+    const [inView, setInView] = useState(() => !intersectionObserverAvailable());
     const ref = useRef<HTMLImageElement>(null);
 
     useEffect(() => {
@@ -28,14 +29,9 @@ const LazyImage = ({src, ...otherProps}: LazyImageProps) => {
             });
         };
 
-        if (intersectionObserverAvailable()) {
+        if (intersectionObserverAvailable() && ref.current) {
             const observer = new IntersectionObserver(whenInView);
-            if (ref.current) {
-                observer.observe(ref.current);
-            }
-        } else {
-            // Don't bother with polyfilling IntersectionObserver; just load the image non-lazily.
-            setInView(true);
+            observer.observe(ref.current);
         }
     }, []);
 

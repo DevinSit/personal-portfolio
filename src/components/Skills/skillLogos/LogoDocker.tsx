@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 const LogoDocker = ({className = ""}) => (
     <svg
         className={className}

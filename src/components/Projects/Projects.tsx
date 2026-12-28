@@ -1,8 +1,8 @@
 import {useCallback, useMemo, useState} from "react";
 import classNames from "classnames";
-import {DankMemeClassifierImage, KubailsImage, uFincsImage} from "assets/projectImages";
-import {IconBack, IconExternalLink, IconFlip, IconGithub} from "components/icons";
-import {LazyImage, SectionHeader} from "components/common";
+import {DankMemeClassifierImage, KubailsImage, uFincsImage} from "../../assets/projectImages";
+import {IconBack, IconExternalLink, IconFlip, IconGithub} from "../icons";
+import {LazyImage, SectionHeader} from "../common";
 import "./Projects.scss";
 
 interface Project {

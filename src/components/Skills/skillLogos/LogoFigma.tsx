@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 const LogoFigma = ({className = ""}) => (
     <svg
         className={className}

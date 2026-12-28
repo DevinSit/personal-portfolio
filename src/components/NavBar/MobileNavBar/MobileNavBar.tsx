@@ -1,8 +1,8 @@
 import {useCallback, useMemo, useState} from "react";
 import classNames from "classnames";
-import {Logo} from "components/common";
-import {NAVBAR_ITEMS} from "utils/constants";
-import {scrollTo} from "utils/helpers";
+import {Logo} from "../../common";
+import {NAVBAR_ITEMS} from "../../../utils/constants";
+import {scrollTo} from "../../../utils/helpers";
 import "./MobileNavBar.scss";
 
 const MobileNavBar = () => {

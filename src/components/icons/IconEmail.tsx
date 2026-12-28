@@ -1,5 +1,3 @@
-/* eslint-disable */
-
 const IconEmail = ({className = ""}) => (
     <svg
         className={className}
