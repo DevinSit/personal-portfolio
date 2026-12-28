@@ -17,11 +17,14 @@ const About = () => (
 
                 <p className="about-content-paragraph">
                     But <em>you</em> probably care most that I’m a{" "}
-                    <span className="about-highlight">Classically Trained Developer</span>. As such,
-                    I strive to build user experiences from the <strong>absolute ground up</strong>{" "}
-                    — from idea conception all the way to solution delivery — and I hit on the{" "}
-                    <strong>full spectrum</strong> of web and mobile development domains to get it
-                    done.
+                    <span className="about-highlight">Classically Trained Developer</span>. I
+                    learned my craft the old-fashioned way — fundamentals first, code written by
+                    hand (#vimforever), and systems understood from the inside out — so I know what{" "}
+                    <strong>solid engineering</strong> actually looks like. That grounding also
+                    makes me better at using AI, not just another prompt-and-pray developer: I have
+                    experience with it in many forms, from LLM-powered tools and coding assistants
+                    to machine learning models in real products, and I know when it genuinely helps
+                    versus when it&apos;s just generating <em>slop</em>.
                 </p>
             </div>
         </div>
