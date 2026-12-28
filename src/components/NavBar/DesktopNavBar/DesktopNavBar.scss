@@ -1,7 +1,7 @@
-@import "style/_colors.scss";
-@import "style/_dimens.scss";
-@import "style/_media_queries.scss";
-@import "style/_mixins.scss";
+@import "@/style/_colors.scss";
+@import "@/style/_dimens.scss";
+@import "@/style/_media_queries.scss";
+@import "@/style/_mixins.scss";
 
 .navbar-desktop {
     align-items: center;
@@ -9,7 +9,7 @@
     display: flex;
     height: $header-height;
     justify-content: space-between;
-    padding: 0 $default-spacing*4;
+    padding: 0 $default-spacing * 4;
     position: fixed;
     transition: box-shadow 0.2s;
     width: 100%;

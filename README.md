@@ -1,86 +1,45 @@
 # Personal Portfolio
 
-> My personal portfolio site, hosted at [devinsit.com](https://devinsit.com).
+Devin Sit's personal portfolio site, built with React, TypeScript, and Vite.
 
-![Screenshot](docs/images/Portfolio.png?raw=true)
+## Development
 
-This is the repo containing the code for my personal site, built using **Preact**. It shows off things like my skills, some of my projects, and how to get in contact with me. Check it out!
-
-## Repo Structure
-
-```
-├── app.yaml                    # App Engine configuration
-├── cloudbuild.master.yaml      # Cloud Build pipeline for the 'master' branch; handles deploying to prod
-├── cloudbuild.yaml             # Cloud Build pipeline for the non-master branches; handles linting
-├── docs/                       # Miscellaneous docs and images
-├── Makefile                    # Useful commands for local development
-├── package.json                # NPM dependencies
-├── package-lock.json           # NPM dependencies lock file
-├── preact.config.js            # Webpack configuration for preact-cli
-├── scripts/                    # Useful scripts for local development/build pipeline
-└── src/                        # The code for the actual site
+```sh
+npm install
+npm run dev      # dev server on http://localhost:3000
+npm run build    # production build into dist/
+npm run preview  # serve the built dist/ locally on port 3000
+npm run lint     # ESLint
 ```
 
-## Tech Stack
+Node.js version is pinned in `.nvmrc` (and `.tool-versions` for mise/asdf);
+`package.json` requires Node `>=22.13.0`.
 
-- **Language**: JavaScript
-- **Framework**: Preact
-- **Hosting**: App Engine on Google Cloud
-- **CI/CD**: Cloud Build on Google Cloud
+## Deployment: Cloudflare Pages (Git integration)
 
-### Why did I choose Preact?
+This is a purely static site — no backend or server config is needed. The
+build output (`dist/`) is served as-is by Cloudflare Pages, which enforces
+HTTPS automatically. Vite copies `public/_headers` and `public/_redirects`
+into `dist/` on every build:
 
-Normally I'd be using **React** since I am, after all, most experienced with that framework. However, since this is more of a web _site_ than a web _app_ (i.e. there is less interactivity and more static content), it made more sense to go with the lightweight **Preact** to try and get the page size and load times as low as possible.
+- `public/_redirects` — SPA fallback: unknown paths serve `index.html`.
+- `public/_headers` — immutable caching for content-hashed `/assets/*`
+  files; `index.html` is always revalidated.
 
-Obviously, even using something like **Preact** is overkill for a mostly static site like this, but since it's the paradigm for building websites that I'm most comfortable with, I can build things out a lot faster than writing straight up HTML markup and DOM manipulation by hand.
+### One-time setup in the Cloudflare dashboard
 
-### CI/CD Pipeline 
+1. **Workers & Pages → Create → Pages → Connect to Git**, and select this
+   repository.
+2. Set the build configuration:
+   - **Framework preset:** Vite (or None — the settings below are equivalent)
+   - **Build command:** `npm run build`
+   - **Build output directory:** `dist`
+   - **Root directory:** `/` (leave blank)
+3. Add the environment variable **`NODE_VERSION` = `26.15.1`** under
+   *Settings → Environment variables* (Cloudflare Pages also reads `.nvmrc`,
+   but the explicit variable takes precedence).
+4. Deploy. Every push to the production branch then triggers a new
+   deployment, and pull requests get preview deployments automatically.
 
-There are two pipelines for this repo: one for the `master` branch and one for every non-master branch.
-
-The regular, non-master pipeline just handles running the linter (**ESLint**) to make sure my stringent code style rules are kept in check.
-
-The `master` pipeline handles linting just like the non-master pipeline, however it also handles deploying to the production **App Engine** environment to make everything available at [devinsit.com](https://devinsit.com).
-
-## Local Development
-
-The following is a guide on how to bring up the site locally for development purposes.
-
-### Prerequisites
-
-Since this site isn't Dockerized, you'll need the following installed:
-
-- Node + NPM (latest version is fine)
-- `make`
-
-### Bringing up the Site
-
-First, we need to install the NPM dependencies:
-
-```
-npm ci
-```
-
-Then, we can start the site:
-
-```
-make start
-
-or
-
-npm run start
-```
-
-Once the site has finished starting, it will be available on [localhost:3000](http://localhost:3000).
-
-## Contributing
-
-Since this is my personal site, it's not exactly open to contributions. But if you like the theme and style, hey, it's open source, so feel free to fork it and make it your own! 
-
-## Authors
-
-- **Devin Sit**
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE.md) file for details.
+No `wrangler.toml` is needed for Git-connected Pages deployments. Only add
+one if switching to manual deploys with `wrangler pages deploy dist`.

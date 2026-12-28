@@ -1,20 +1,20 @@
-@import "style/_colors.scss";
-@import "style/_dimens.scss";
-@import "style/_media_queries.scss";
-@import "style/_mixins.scss";
+@import "@/style/_colors.scss";
+@import "@/style/_dimens.scss";
+@import "@/style/_media_queries.scss";
+@import "@/style/_mixins.scss";
 
 $hamburger-layer-width: 20px;
 $hamburger-layer-height: 2px;
 $hamburger-layer-spacing: 4px;
 $hamburger-layer-color: $color-light;
-$hamburger-hover-opacity: 1.0;
-$hamburger-active-hover-opacity: 1.0;
+$hamburger-hover-opacity: 1;
+$hamburger-active-hover-opacity: 1;
 
-@import "style/hamburgers/hamburgers";
+@import "@/style/hamburgers/hamburgers";
 
 $menu-fab-spacing: $default-spacing * 1.5;
 $menu-background-offset: -105vmax;
-$menu-background-position: $menu-fab-spacing + ($menu-fab-diameter / 2);
+$menu-background-position: $menu-fab-spacing + ($menu-fab-diameter * 0.5);
 $menu-background-size: 235vmax;
 $menu-background-z-index: 99998;
 $menu-foreground-z-index: 99999;
@@ -51,7 +51,7 @@ $menu-foreground-z-index: 99999;
             display: flex;
             opacity: 1;
         }
-        
+
         .navbar-nav-item {
             @include section-header();
 
