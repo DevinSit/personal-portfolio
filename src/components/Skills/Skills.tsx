@@ -20,7 +20,7 @@ const ContentHeader = ({skill}: {skill: string}) => (
         <div className={classNames("skills-header-left", "skills-content-header-left")}>
             <p className="skills-selector-description">
                 So what exactly can this{" "}
-                <span className="skills-highlight">Full Stack Developer</span> do?
+                <span className="skills-highlight">Classically Trained Developer</span> do?
             </p>
             <p className="skills-selector-description">Let&apos;s take a look.</p>
         </div>
